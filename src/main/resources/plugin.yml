@@ -1,0 +1,9 @@
+name: TomDeathLeaderboard
+version: 1.0
+main: thomas.tomDeathLeaderboard.TomDeathLeaderboard
+api-version: 1.21
+commands:
+  topdeaths:
+    description: Shows the top 10 players with the most deaths on the server.
+    permission: tomdeathleaderboard.view
+    usage: /topdeaths
