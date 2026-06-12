@@ -1,0 +1,9 @@
+# TomDeathLeaderboard Configuration
+
+scoreboard-leaderboard:
+  # If true, the top death leaderboard will be displayed on the right side of the screen (sidebar)
+  enabled: true
+  # The title of the Scoreboard (Supports classic color codes with &)
+  title: "&6&lServer Leaderboard"
+  # The maximum number of players to show on the scoreboard (max 15)
+  slots: 10

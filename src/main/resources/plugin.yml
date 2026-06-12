@@ -2,8 +2,25 @@ name: TomDeathLeaderboard
 version: 1.0
 main: thomas.tomDeathLeaderboard.TomDeathLeaderboard
 api-version: 1.21
+softdepend: [PlaceholderAPI]
 commands:
   topdeaths:
     description: Shows the top 10 players with the most deaths on the server.
     permission: tomdeathleaderboard.view
     usage: /topdeaths
+  deaths:
+    description: View your own deaths, toggle scoreboard, or view another player's deaths.
+    permission: tomdeathleaderboard.view
+    usage: /deaths [player|toggle]
+  deathadmin:
+    description: Admin control commands for TomDeathLeaderboard.
+    permission: tomdeathleaderboard.admin
+    usage: /deathadmin <set|reset|reload>
+
+permissions:
+  tomdeathleaderboard.view:
+    description: Allows players to see death scores and leaderboards.
+    default: true
+  tomdeathleaderboard.admin:
+    description: Allows full admin management over death counts and reloading configs.
+    default: op
