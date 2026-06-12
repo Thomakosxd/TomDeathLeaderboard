@@ -49,3 +49,5 @@ scoreboard-leaderboard:
   # The maximum number of players to show on the scoreboard (max 15)
   slots: 10
 ```
+
+![bStats](https://bstats.org/signatures/bukkit/TomDeathLeaderboard.svg)
