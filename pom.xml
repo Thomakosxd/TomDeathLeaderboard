@@ -6,7 +6,7 @@
 
     <groupId>thomas</groupId>
     <artifactId>tomdeathleaderboard</artifactId>
-    <version>1.0</version>
+    <version>BETA-2.0</version>
     <packaging>jar</packaging>
 
     <name>TomDeathLeaderboard</name>

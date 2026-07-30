@@ -2,7 +2,7 @@
 
 A lightweight, robust, and lag-free Minecraft plugin for Paper/Spigot that tracks player deaths and displays them on a beautifully formatted server leaderboard.
 
-## ✨ Features
+##  Features
 
 * **Automatic Tracking:** Permanently saves player death counts using secure UUID data storage (`deathdata.yml`).
 * **In-Game Leaderboard:** Custom chat display showing the Top 10 players with the most deaths.
@@ -14,9 +14,9 @@ A lightweight, robust, and lag-free Minecraft plugin for Paper/Spigot that track
 
 ---
 
-## 📜 Commands & Permissions
+##  Commands & Permissions
 
-### 👥 Player Commands
+###  Player Commands
 * `/topdeaths` - View the Top 10 player deaths leaderboard in chat.
     * *Permission:* `tomdeathleaderboard.view` (Default: everyone)
 * `/deaths` - Check your own total death count.
@@ -26,7 +26,7 @@ A lightweight, robust, and lag-free Minecraft plugin for Paper/Spigot that track
 * `/deaths toggle` - Turn the sidebar scoreboard leaderboard on or off for yourself.
     * *Permission:* `tomdeathleaderboard.view`
 
-### 🛠️ Admin Commands
+###  Admin Commands
 * `/deathadmin set <player> <amount>` - Hand-modify a player's death count.
     * *Permission:* `tomdeathleaderboard.admin` (Default: OP)
 * `/deathadmin reset <player>` - Reset a specific player's deaths to 0.
@@ -36,7 +36,7 @@ A lightweight, robust, and lag-free Minecraft plugin for Paper/Spigot that track
 
 ---
 
-## ⚙️ Configuration (`config.yml`)
+##  Configuration (`config.yml`)
 
 ```yaml
 # TomDeathLeaderboard Configuration
